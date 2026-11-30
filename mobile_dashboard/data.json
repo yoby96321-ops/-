@@ -1,17 +1,17 @@
 {
   "symbol": "00403A",
-  "updated_at": "2026-11-30 13:28:10 CST",
-  "updated_at_epoch": 1796016490,
+  "updated_at": "2026-11-30 13:30:08 CST",
+  "updated_at_epoch": 1796016608,
   "latest_quote": {
-    "price": 8.31,
-    "time": "2026-11-30 13:25:00",
+    "price": 8.32,
+    "time": "2026-11-30 13:30:00",
     "source": "元大 5 分 K（即時訂閱暫未收到）",
     "bid": null,
     "ask": null
   },
-  "today_change_pct": 5.859873897526668,
+  "today_change_pct": 5.987262434106122,
   "today_estimated_volume": null,
-  "model_note": "歷史相似日模型；有效樣本 20 天。預測偏差校正已啟用：已比對 7 個完整交易日，目前修正 +0.015 元（至少 3 天後開始調整）。資料庫目前保存日線 147 筆、5 分 K 4265 筆。每日資料來源 Yahoo Finance，盤中報價來自元大 SPARK API。",
+  "model_note": "歷史相似日模型；有效樣本 20 天。預測偏差校正已啟用：已比對 7 個完整交易日，目前修正 +0.015 元（至少 3 天後開始調整）。資料庫目前保存日線 147 筆、5 分 K 4266 筆。每日資料來源 Yahoo Finance，盤中報價來自元大 SPARK API。",
   "model_calibration": {
     "validated_days": 7,
     "required_days": 3,
@@ -22,13 +22,13 @@
   "model_validation": {
     "method": "依日期往前回測，不使用預測日資料；與前收不變基準比較",
     "sessions": 20,
-    "points": 1079,
-    "mae": 0.3567723020170464,
-    "baseline_mae": 0.3489806010835804,
-    "mae_improvement_pct": -2.232703167245643,
+    "points": 1080,
+    "mae": 0.35685540180364594,
+    "baseline_mae": 0.3490926561708803,
+    "mae_improvement_pct": -2.2236920472385364,
     "direction_accuracy_pct": 45.0,
     "median_close_error": 0.07507068353049373,
-    "coverage_iqr_pct": 17.516218721037998,
+    "coverage_iqr_pct": 17.5,
     "from_date": "2026-11-03",
     "to_date": "2026-11-30"
   },
@@ -810,8 +810,8 @@
     "reasons": [
       "模型估計收盤中位數 7.89 元，相對參考收盤 7.85 元約 +0.48%；估計區間 7.72～7.96 元。",
       "MA5 7.92 元、MA20 8.23 元，短中期均線偏弱排列。",
-      "MACD -0.5262、訊號線 -0.5937，目前在訊號線上方；柱狀值 0.0675。",
-      "RSI14 47.0，目前未到常見偏熱或偏弱區。"
+      "MACD -0.5254、訊號線 -0.5935，目前在訊號線上方；柱狀值 0.0681。",
+      "RSI14 47.1，目前未到常見偏熱或偏弱區。"
     ],
     "forecast_change_pct": 0.48453831164771977
   },
@@ -1044,15 +1044,15 @@
     "training_days": 77,
     "generated_at": "09:15",
     "backtest": {
-      "days": 57,
-      "actual_tail_days": 22,
-      "hits": 13,
+      "days": 58,
+      "actual_tail_days": 23,
+      "hits": 14,
       "misses": 9,
       "false_alerts": 1,
-      "baseline_hits": 12,
+      "baseline_hits": 13,
       "threshold_pct": 3.0,
-      "mae_pct": 1.4717761412346007,
-      "baseline_pct": 1.4385857509493358
+      "mae_pct": 1.4788968463876835,
+      "baseline_pct": 1.4423351513731906
     }
   },
   "comparison_forecast": {
@@ -2775,7 +2775,7 @@
       {
         "time": "13:30",
         "predicted": 7.888036161634823,
-        "actual": null
+        "actual": 8.32
       }
     ]
   },
@@ -4094,6 +4094,11 @@
       "time": "13:24",
       "actual": 8.31,
       "date": "2026-11-30"
+    },
+    {
+      "time": "13:30",
+      "actual": 8.32,
+      "date": "2026-11-30"
     }
   ],
   "technical_analysis": {
@@ -4102,14 +4107,14 @@
     "data_date": "2026-11-30",
     "is_intraday": true,
     "session_count": 79,
-    "latest_bar_count": 53,
+    "latest_bar_count": 54,
     "sufficient_for_macd": true,
-    "ma5": 7.919999999999999,
-    "ma20": 8.234,
-    "macd": -0.5261640042492868,
-    "macd_signal": -0.5936738845963621,
-    "macd_histogram": 0.06750988034707528,
-    "rsi14": 47.02197186428077,
+    "ma5": 7.922,
+    "ma20": 8.2345,
+    "macd": -0.525366283451568,
+    "macd_signal": -0.5935143404368184,
+    "macd_histogram": 0.0681480569852504,
+    "rsi14": 47.12571470497624,
     "candles": [
       {
         "date": "2026-09-01",
@@ -5001,15 +5006,15 @@
         "open": 8.18,
         "high": 8.37,
         "low": 8.06,
-        "close": 8.31,
-        "volume": 181565.0,
-        "ma5": 7.919999999999999,
-        "ma20": 8.234,
-        "macd": -0.5261640042492868,
-        "macd_signal": -0.5936738845963621,
-        "macd_histogram": 0.06750988034707528,
-        "rsi14": 47.02197186428077,
-        "bars": 53
+        "close": 8.32,
+        "volume": 183149.0,
+        "ma5": 7.922,
+        "ma20": 8.2345,
+        "macd": -0.525366283451568,
+        "macd_signal": -0.5935143404368184,
+        "macd_histogram": 0.0681480569852504,
+        "rsi14": 47.12571470497624,
+        "bars": 54
       }
     ]
   }
